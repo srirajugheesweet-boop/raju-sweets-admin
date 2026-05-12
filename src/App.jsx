@@ -19,6 +19,8 @@ import {
   Boxes,
   UserCog,
   Tag,
+  Briefcase,
+  Clock,
 } from 'lucide-react';
 import './App.css';
 import logo from './assets/logo.png';
@@ -39,6 +41,8 @@ import Users from './pages/Users';
 import CreateOrder from './pages/CreateOrder';
 import Customers from './pages/Customers';
 import CustomerDetails from './pages/CustomerDetails';
+import Employees from './pages/Employees';
+import Timesheet from './pages/Timesheet';
 
 // ─── Sidebar ─────────────────────────────────────────────────────────────────
 const Sidebar = () => {
@@ -118,6 +122,16 @@ const Sidebar = () => {
             <NavLink to="/users" className={({ isActive }) => `nav-item ${isActive ? 'active' : ''}`}>
               <UserCog className="nav-icon" />
               <span>Users & Roles</span>
+            </NavLink>
+
+            <NavLink to="/employees" className={({ isActive }) => `nav-item ${isActive ? 'active' : ''}`}>
+              <Briefcase className="nav-icon" />
+              <span>Employees</span>
+            </NavLink>
+
+            <NavLink to="/timesheet" className={({ isActive }) => `nav-item ${isActive ? 'active' : ''}`}>
+              <Clock className="nav-icon" />
+              <span>Timesheet</span>
             </NavLink>
 
             <NavLink to="/reports" className={({ isActive }) => `nav-item ${isActive ? 'active' : ''}`}>
@@ -304,6 +318,18 @@ function AppRoutes() {
       <Route path="/users" element={
         <ProtectedRoute roles={['super_admin']}>
           <AppLayout><Users /></AppLayout>
+        </ProtectedRoute>
+      } />
+
+      <Route path="/employees" element={
+        <ProtectedRoute roles={['super_admin']}>
+          <AppLayout><Employees /></AppLayout>
+        </ProtectedRoute>
+      } />
+
+      <Route path="/timesheet" element={
+        <ProtectedRoute roles={['super_admin']}>
+          <AppLayout><Timesheet /></AppLayout>
         </ProtectedRoute>
       } />
 
