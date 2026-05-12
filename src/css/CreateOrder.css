@@ -1,0 +1,368 @@
+.co-main-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  animation: fadeIn 0.4s ease-out;
+}
+
+.co-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.co-header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.co-back-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  background: #fff;
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  transition: all 0.2s;
+}
+
+.co-back-btn:hover {
+  background: #f1f5f9;
+  color: var(--text-primary);
+}
+
+.co-title-section h1 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.co-breadcrumb {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+.co-save-btn {
+  background: var(--sidebar-bg);
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+}
+
+.co-content-grid {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 16px;
+  align-items: start;
+}
+
+.co-left-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.co-card {
+  background: #fff;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  padding: 16px;
+}
+
+.co-card-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.co-card-title svg {
+  color: var(--text-muted);
+}
+
+.co-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.co-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.co-form-group.full-width {
+  grid-column: span 2;
+}
+
+.co-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.co-input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+}
+
+.co-input:focus {
+  border-color: var(--sidebar-bg);
+  outline: none;
+}
+
+.co-textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* Item Selection Section */
+.co-search-bar {
+  position: relative;
+}
+
+.co-search-icon {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+}
+
+.co-search-input {
+  padding-left: 32px !important;
+}
+
+.co-item-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 12px;
+  max-height: 500px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.co-item-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.co-item-card:hover {
+  border-color: var(--sidebar-bg);
+  background: #f9fafb;
+}
+
+.co-item-image {
+  width: 100%;
+  aspect-ratio: 1.2;
+  background: #f1f5f9;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.co-item-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.co-item-name {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.co-item-price {
+  color: var(--sidebar-bg);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+/* Right Panel: Summary */
+.co-right-panel {
+  position: sticky;
+  top: 16px;
+}
+
+.co-summary-card {
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100vh - 140px);
+}
+
+.co-summary-items {
+  flex: 1;
+  overflow-y: auto;
+  margin: 12px 0;
+  padding-right: 4px;
+}
+
+.co-order-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.co-oi-info h4 {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.co-oi-sub {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.co-oi-price {
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--text-primary);
+}
+
+.co-oi-remove {
+  color: var(--text-muted);
+  padding: 4px;
+  border-radius: 4px;
+}
+
+.co-oi-remove:hover {
+  background: #fee2e2;
+  color: var(--danger);
+}
+
+.co-summary-footer {
+  border-top: 1px solid var(--border);
+  padding-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.co-summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+}
+
+.co-total-row {
+  margin-top: 4px;
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--sidebar-bg);
+}
+
+.co-place-btn {
+  width: 100%;
+  background: var(--sidebar-bg);
+  color: #fff;
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+/* Modal Styles */
+.co-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.co-modal-container {
+  background: #fff;
+  border-radius: var(--radius-sm);
+  width: 100%;
+  max-width: 360px;
+  overflow: hidden;
+}
+
+.co-modal-header {
+  padding: 16px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.co-modal-title h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.co-modal-title p {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.co-modal-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.co-modal-footer {
+  padding: 12px 16px;
+  background: #f9fafb;
+  display: flex;
+  gap: 8px;
+}
+
+.co-modal-btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.co-modal-btn-cancel {
+  background: #fff;
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+}
+
+.co-modal-btn-submit {
+  background: var(--sidebar-bg);
+  color: #fff;
+}
